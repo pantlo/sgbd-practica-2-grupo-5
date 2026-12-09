@@ -9,13 +9,13 @@ Calcula indicadores diagnósticos e intervalos de confianza a partir de una tabl
 
 ## Instalación y uso
 
-Sustituye `PROPIETARIO/REPOSITORIO` por la ruta del repositorio público. Los ejemplos usan la rama `main`.
+Los ejemplos usan la rama `main` del repositorio público.
 
 En una sesión limpia de R:
 
 ```r
 install.packages("remotes", repos = "https://cloud.r-project.org")
-remotes::install_github("PROPIETARIO/REPOSITORIO@main", upgrade = "never")
+remotes::install_github("pantlo/sgbd-practica-2-grupo-5@main", upgrade = "never")
 library(diagdual)
 res <- diagdual(vp = 11, fp = 34, fn = 2, vn = 294)
 print(round(res, 4))
@@ -26,7 +26,7 @@ try(diagdual(-1, 34, 2, 294))
 En una sesión limpia de Stata 15.1 o posterior:
 
 ```stata
-net install diagdual, from("https://raw.githubusercontent.com/PROPIETARIO/REPOSITORIO/main/stata")
+net install diagdual, from("https://raw.githubusercontent.com/pantlo/sgbd-practica-2-grupo-5/main/stata")
 diagdual 11 34 2 294
 matrix resultados = r(resultados)
 display resultados["or", "ic_inf"]
