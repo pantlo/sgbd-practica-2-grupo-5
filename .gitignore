@@ -1,0 +1,8 @@
+*.Rcheck/
+*.tar.gz
+*.log
+*.smcl
+.Rhistory
+.RData
+
+/entrega/

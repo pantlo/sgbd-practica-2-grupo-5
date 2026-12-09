@@ -1,0 +1,5 @@
+v 3
+d diagdual: Indicadores diagnosticos para tablas 2x2
+f diagdual.ado
+f diagdual.sthlp
+

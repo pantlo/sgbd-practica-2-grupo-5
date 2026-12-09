@@ -1,0 +1,4 @@
+v 3
+d Herramienta epidemiologica dual
+p diagdual Indicadores diagnosticos para tablas 2x2
+
