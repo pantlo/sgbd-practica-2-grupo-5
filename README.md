@@ -70,6 +70,19 @@ do Grupo5_comprobacion.do
 
 Se probaron seis tablas válidas y ocho entradas erróneas. R y Stata coincidieron al cuarto decimal en las 48 filas de resultados. La validación independiente empleó `stats::binom.test` para proporciones e intervalos, un modelo logístico binomial agrupado con `confint.default` para la OR e intervalo, y las identidades directas para las dos LR y Youden. En el caso común se obtuvo sensibilidad 0.8462, especificidad 0.8963, VPP 0.2444, VPN 0.9932, LR+ 8.1629, LR− 0.1716, OR 47.5588 y Youden 0.7425.
 
+### Comparación de resultados en el caso clínico común ($VP=11, FP=34, FN=2, VN=294$)
+
+| Indicador | R (Estimación) | Stata (Estimación) | R (IC 95 %) | Stata (IC 95 %) | Coincidencia |
+|---|---:|---:|---|---|---|
+| **Sensibilidad (`sens`)** | 0.8462 | 0.8462 | [0.5455, 0.9808] | [0.5455, 0.9808] | Exacta (4 dec.) |
+| **Especificidad (`esp`)** | 0.8963 | 0.8963 | [0.8582, 0.9271] | [0.8582, 0.9271] | Exacta (4 dec.) |
+| **VPP (`vpp`)** | 0.2444 | 0.2444 | [0.1288, 0.3954] | [0.1288, 0.3954] | Exacta (4 dec.) |
+| **VPN (`vpn`)** | 0.9932 | 0.9932 | [0.9758, 0.9992] | [0.9758, 0.9992] | Exacta (4 dec.) |
+| **LR+ (`lrp`)** | 8.1629 | 8.1629 | — | — | Exacta (4 dec.) |
+| **LR− (`lrn`)** | 0.1716 | 0.1716 | — | — | Exacta (4 dec.) |
+| **Odds Ratio (`or`)** | 47.5588 | 47.5588 | [10.1155, 223.6026] | [10.1155, 223.6026] | Exacta (4 dec.) |
+| **Índice de Youden (`youden`)** | 0.7425 | 0.7425 | — | — | Exacta (4 dec.) |
+
 ## Archivos y desarrollo
 
 - `DESCRIPTION`, `NAMESPACE`, `R/` y `man/` contienen el paquete de R.
@@ -77,6 +90,11 @@ Se probaron seis tablas válidas y ocho entradas erróneas. R y Stata coincidier
 - `validacion/` contiene los guiones reproducibles del Grupo 5.
 
 El código de las dos implementaciones y las pruebas se mantienen en el mismo repositorio para que cada revisión pueda validarse con los mismos datos. La atribución individual debe corresponder al historial de contribuciones efectivamente realizadas.
+
+### Equipo y control de versiones (Grupo 5)
+
+- **Integrantes:** Lucrezia Galli, Marta Arias Mosquera, Yuliya Sahanyuk, Manuel Suárez Sánchez y David González Martín.
+- **Gestión del repositorio:** Proyecto alojado en GitHub bajo la rama `main`, donde se centralizan el paquete de R, el comando de Stata, los scripts de validación cruzada y las revisiones de documentación.
 
 ## Referencias
 
