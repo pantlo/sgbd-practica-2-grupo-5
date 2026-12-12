@@ -70,7 +70,7 @@ do Grupo5_comprobacion.do
 
 Se probaron seis tablas válidas y ocho entradas erróneas. R y Stata coincidieron al cuarto decimal en las 48 filas de resultados. La validación independiente empleó `stats::binom.test` para proporciones e intervalos, un modelo logístico binomial agrupado con `confint.default` para la OR e intervalo, y las identidades directas para las dos LR y Youden. En el caso común se obtuvo sensibilidad 0.8462, especificidad 0.8963, VPP 0.2444, VPN 0.9932, LR+ 8.1629, LR− 0.1716, OR 47.5588 y Youden 0.7425.
 
-### Comparación de resultados en el caso clínico común ($VP=11, FP=34, FN=2, VN=294$)
+### Comparación de resultados en el caso clínico común (VP = 11, FP = 34, FN = 2, VN = 294)
 
 | Indicador | R (Estimación) | Stata (Estimación) | R (IC 95 %) | Stata (IC 95 %) | Coincidencia |
 |---|---:|---:|---|---|---|
@@ -89,11 +89,17 @@ Se probaron seis tablas válidas y ocho entradas erróneas. R y Stata coincidier
 - `stata/` contiene el programa, ayuda y ficheros de instalación por red de Stata.
 - `validacion/` contiene los guiones reproducibles del Grupo 5.
 
-El código de las dos implementaciones y las pruebas se mantienen en el mismo repositorio para que cada revisión pueda validarse con los mismos datos. La atribución individual debe corresponder al historial de contribuciones efectivamente realizadas.
+El código de las dos implementaciones y las pruebas se mantienen en el mismo repositorio para que cada revisión pueda validarse con los mismos datos. 
 
 ### Equipo y control de versiones (Grupo 5)
 
-- **Integrantes:** Lucrezia Galli, Marta Arias Mosquera, Yuliya Sahanyuk, Manuel Suárez Sánchez y David González Martín.
+| Integrante | Usuario de GitHub |
+|---|---|
+| Lucrezia Galli | `lugalli-blip` |
+| Marta Arias Mosquera | `maaria15-beep` |
+| Yuliya Sahanyuk | `yulia513` |
+| David González Martín | `pantlo` |
+
 - **Gestión del repositorio:** Proyecto alojado en GitHub bajo la rama `main`, donde se centralizan el paquete de R, el comando de Stata, los scripts de validación cruzada y las revisiones de documentación.
 
 ## Referencias
