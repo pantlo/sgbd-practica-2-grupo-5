@@ -2,10 +2,13 @@ Package: diagdual
 Type: Package
 Title: Diagnostic Measures for Two-by-Two Tables
 Version: 0.1.0
-Authors@R: person("Equipo", "SGBD", email = "equipo@example.invalid", role = c("aut", "cre"))
+Authors@R: c(
+    person("David", "González Martín", email="davigo27@ucm.es", role =c( "aut", "cre")),
+    person("Lucrezia", "Galli", role = "aut"),
+    person("Marta", "Arias Mosquera", role = "aut"),
+    person("Yuliya", "Sahanyuk", role = "aut"))
 Description: Computes diagnostic performance measures and confidence
     intervals from four counts, with an equivalent Stata implementation.
 License: GPL-3
 Encoding: UTF-8
 Imports: stats
-
