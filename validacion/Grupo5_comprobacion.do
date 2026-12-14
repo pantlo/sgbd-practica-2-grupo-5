@@ -1,4 +1,9 @@
-* Practica II SGBD. Grupo 5. Integrantes: Marta, Lucrezia, David, Yulia Shanyuk, Manuel y Jose.
+* Practica II SGBD. Grupo 5. Integrantes: 
+* Lucrezia Galli	(lugalli-blip)
+* Marta Arias Mosquera	(maaria15-beep)
+* Yuliya Sahanyuk	(yulia513)
+* David González Martín	(pantlo)
+
 * El orden de los recuentos es VP, FP, FN, VN.
 version 15.1
 set more off
